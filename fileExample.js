@@ -18,12 +18,33 @@ const fs = require('fs');
 
 
 // Write file
-let content = "Wow this is dynamic content";
-fs.writeFile('new_file.txt', content, (err) => {
+// let content = "Wow this is dynamic content";
+// fs.writeFile('new_file.txt', content, (err) => {
+//     if(err){
+//         console.log(err);
+//     }
+//     else{
+//         console.log("saved");
+//     }
+// });
+
+
+// appendFile
+// fs.appendFile("./abc.txt", " New Content", (err) => {
+//     if(err){
+//         console.log(err);
+//     }
+//     else{
+//         console.log("saved");
+//     }
+// });
+
+// deleteFile
+fs.unlink("./abc.txt", (err) => {
     if(err){
         console.log(err);
     }
     else{
-        console.log("saved");
+        console.log("File dlt");
     }
 });
