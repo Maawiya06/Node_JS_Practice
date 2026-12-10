@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services - BrandHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <style>
+    body {
+      background-color: #f8fafc;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Unified Hero Section matching Home & About Pages */
+    .hero-section {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #312e81 100%);
+      color: #ffffff;
+      padding: 5.5rem 0 6.5rem 0;
+      border-bottom-left-radius: 2.5rem;
+      border-bottom-right-radius: 2.5rem;
+    }
+
+    /* Service & Pricing Cards */
+    .service-card {
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      border-radius: 1.25rem;
+      background: #ffffff;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 1rem 2.5rem rgba(15, 23, 42, 0.09) !important;
+    }
+
+    .service-card-featured {
+      background: linear-gradient(145deg, #0f172a 0%, #1e293b 65%, #312e81 100%);
+      color: #ffffff;
+      border: none;
+    }
+
+    .icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Process Step Pills */
+    .process-step {
+      background: #ffffff;
+      border-radius: 1rem;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+    }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navigation Bar (Exact match to Home & About, with 'Services' active) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4 tracking-tight" href="/">
+        <span class="text-primary">Brand</span>Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active fw-semibold" aria-current="page" href="/services">Services</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control form-control-sm rounded-pill me-2 px-3 bg-dark text-white border-secondary" type="search" placeholder="Search..." aria-label="Search">
+          <button class="btn btn-primary btn-sm rounded-pill px-4 fw-semibold" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section text-center shadow">
+    <div class="container">
+      <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 rounded-pill px-3 py-2 mb-3">
+        What We Offer
+      </span>
+      <h1 class="display-4 fw-bold mb-3">Solutions Built to Scale</h1>
+      <p class="lead text-light text-opacity-75 mx-auto mb-4" style="max-width: 640px;">
+        Explore our core services designed to help you launch faster, improve performance, and deliver a seamless user experience.
+      </p>
+      <a href="#packages" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm fw-semibold">View Plans &amp; Packages</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container my-5 py-3 flex-grow-1">
+
+    <!-- Core Services Grid -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Our Core Services</h2>
+      <p class="text-muted">Tailored capabilities for modern web applications and digital products.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-6 col-lg-4">
+        <div class="card service-card h-100 p-4 shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <div class="icon-box bg-primary bg-opacity-10 text-primary fw-bold">01</div>
+            <h5 class="card-title fw-bold">UI / UX Web Design</h5>
+            <p class="card-text text-muted flex-grow-1">
+              Clean, responsive interfaces crafted with modern typography, intuitive navigation, and balanced visual hierarchy.
+            </p>
+            <a href="#packages" class="text-primary fw-semibold text-decoration-none mt-3">Learn more &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card service-card h-100 p-4 shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <div class="icon-box bg-info bg-opacity-10 text-info fw-bold">02</div>
+            <h5 class="card-title fw-bold">Full-Stack Development</h5>
+            <p class="card-text text-muted flex-grow-1">
+              Fast, reliable front-end and back-end builds engineered for security, clean routing, and smooth performance.
+            </p>
+            <a href="#packages" class="text-primary fw-semibold text-decoration-none mt-3">Learn more &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card service-card h-100 p-4 shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <div class="icon-box bg-success bg-opacity-10 text-success fw-bold">03</div>
+            <h5 class="card-title fw-bold">Speed &amp; SEO Optimization</h5>
+            <p class="card-text text-muted flex-grow-1">
+              Lightweight assets, clean semantic HTML, and performance tuning so every page loads in milliseconds.
+            </p>
+            <a href="#packages" class="text-primary fw-semibold text-decoration-none mt-3">Learn more &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How It Works / Process Strip -->
+    <div class="my-5 py-4">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">How We Work</h3>
+        <p class="text-muted">A simple, transparent workflow from idea to launch.</p>
+      </div>
+      <div class="row g-3 text-center">
+        <div class="col-md-3">
+          <div class="process-step p-4 shadow-sm h-100">
+            <span class="badge bg-primary rounded-pill mb-2">Phase 1</span>
+            <h6 class="fw-bold mb-1">Discovery</h6>
+            <p class="text-muted small mb-0">Define goals, scope, and technical requirements.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="process-step p-4 shadow-sm h-100">
+            <span class="badge bg-primary rounded-pill mb-2">Phase 2</span>
+            <h6 class="fw-bold mb-1">Design</h6>
+            <p class="text-muted small mb-0">Create clean wireframes and unified page themes.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="process-step p-4 shadow-sm h-100">
+            <span class="badge bg-primary rounded-pill mb-2">Phase 3</span>
+            <h6 class="fw-bold mb-1">Build</h6>
+            <p class="text-muted small mb-0">Develop responsive, fast-loading code.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="process-step p-4 shadow-sm h-100">
+            <span class="badge bg-primary rounded-pill mb-2">Phase 4</span>
+            <h6 class="fw-bold mb-1">Launch</h6>
+            <p class="text-muted small mb-0">Test across devices and deploy smoothly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service Packages Section -->
+    <div id="packages" class="pt-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Flexible Packages</h2>
+        <p class="text-muted">Choose a tier that fits your project stage.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <!-- Starter Tier -->
+        <div class="col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="text-uppercase text-muted fw-semibold small mb-2">Starter</span>
+              <h3 class="fw-bold mb-3">Essential</h3>
+              <p class="text-muted small mb-4">Ideal for landing pages, portfolios, and early prototypes.</p>
+              <ul class="list-unstyled text-muted small mb-4 flex-grow-1">
+                <li class="mb-2">&#10003; Up to 3 Responsive Pages</li>
+                <li class="mb-2">&#10003; Unified Bootstrap 5 Theme</li>
+                <li class="mb-2">&#10003; Fast-Loading Clean Code</li>
+              </ul>
+              <a href="/about" class="btn btn-outline-primary rounded-pill w-100 fw-semibold">Get Started</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Pro Tier -->
+        <div class="col-lg-4">
+          <div class="card service-card service-card-featured h-100 p-4 shadow">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="text-uppercase text-info fw-semibold small">Most Popular</span>
+                <span class="badge bg-primary rounded-pill">Recommended</span>
+              </div>
+              <h3 class="fw-bold mb-3">Professional</h3>
+              <p class="text-light text-opacity-75 small mb-4">Complete multi-page web presence with custom components.</p>
+              <ul class="list-unstyled text-light text-opacity-75 small mb-4 flex-grow-1">
