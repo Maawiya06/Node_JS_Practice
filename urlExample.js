@@ -5,6 +5,9 @@ const url = require('url');
 http.createServer((req, res) => {
 
     console.log(req.url);
-    const urlOb = url.parse(req.url);
+
+    const urlOb = url.parse(req.url, true);
     console.log(urlOb);
+
+    console.log(urlOb.query.keywords);
 }).listen(8082);
