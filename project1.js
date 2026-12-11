@@ -9,6 +9,7 @@ http.createServer((req, res) => {
     //services
 
     const path = req.url;
+    
     if(path == '/about'){
         console.log("about page");
 
@@ -20,6 +21,7 @@ http.createServer((req, res) => {
         res.write(fileContent);
         res.end;
     }
+
     else if(path == '/'){
         console.log("Home page");
 
@@ -31,6 +33,7 @@ http.createServer((req, res) => {
         res.write(fileContent);
         res.end;
     }
+
     else if(path == '/services'){
         console.log("services page");
 
